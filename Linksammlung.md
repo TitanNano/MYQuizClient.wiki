@@ -1,2 +1,2 @@
-1. [offizielles Tutorial]((Xamarin) https://developer.xamarin.com/guides/xamarin-forms/getting-started/hello-xamarin-forms/quickstart/)
+1. [offizielles Tutorial](https://developer.xamarin.com/guides/xamarin-forms/getting-started/hello-xamarin-forms/quickstart/)
 2. [eBook: Creating Mobile Apps with Xamarin.Forms](https://blogs.msdn.microsoft.com/microsoft_press/2016/03/31/free-ebook-creating-mobile-apps-with-xamarin-forms/)
